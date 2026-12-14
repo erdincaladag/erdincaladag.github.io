@@ -3,9 +3,9 @@
 # (source: OpenAlex, matched by ORCID). You can also edit the numbers by hand;
 # set `source: Google Scholar` if you copy them from your Scholar profile.
 # Leave a value empty to show "—".
-citations: 278
+citations: 276
 h_index: 8
 i10_index: 6
 works: 43
 source: OpenAlex
-updated: 2026-12-07
+updated: 2026-12-14
